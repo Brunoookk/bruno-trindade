@@ -483,6 +483,13 @@
     font-family:"Inter",system-ui,sans-serif;font-size:14px;font-weight:500;
     text-transform:none;letter-spacing:0;
   }
+
+  /* link do projeto dentro do monitor */
+  .monitor .link-projeto{margin-top:20px}
+  .monitor .link-projeto a{
+    font-family:"Inter",system-ui,sans-serif;font-size:14px;font-weight:500;
+    color:#ffffff;text-decoration:underline;text-underline-offset:4px;
+  }
 </style>
 </head>
 <body>
@@ -582,10 +589,11 @@
         <div class="tela">
           <article class="quadro ativo">
             <div class="barra-janela" aria-hidden="true"><i></i><i></i><i></i></div>
-            <p class="rotulo-tela">Em construção</p>
-            <h3>Organizador de planilhas</h3>
-            <p>Programa em Python que pega uma planilha de vendas toda bagunçada, limpa o que tá repetido e errado e devolve um relatório decente, com total por mês e por produto.</p>
-            <p class="tecnologias">Python · Excel</p>
+            <p class="rotulo-tela">No ar</p>
+            <h3>Planilha Certa</h3>
+            <p>Eu pego sua planilha de vendas bagunçada, tiro o que tá repetido e errado e devolvo o relatório pronto. Sem instalar nada, e a planilha não sai do seu aparelho.</p>
+            <p class="tecnologias">HTML · CSS · JavaScript</p>
+            <p class="link-projeto"><a href="https://brunoookk.github.io/planilha-certa/" target="_blank" rel="noopener">Abrir a Planilha Certa</a></p>
           </article>
           <article class="quadro">
             <div class="barra-janela" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -606,7 +614,7 @@
       <div class="pe" aria-hidden="true"></div>
       <div class="base" aria-hidden="true"></div>
       <div class="pontos" role="tablist" aria-label="Trocar de projeto no monitor">
-        <button type="button" class="ativo" aria-label="Ver Organizador de planilhas"></button>
+        <button type="button" class="ativo" aria-label="Ver Planilha Certa"></button>
         <button type="button" aria-label="Ver Controle de gastos"></button>
         <button type="button" aria-label="Ver Catálogo de produtos"></button>
       </div>
